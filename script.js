@@ -233,7 +233,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // 7. CONTACT FORM SUBMISSION TO GOOGLE FORM REDIRECTION
   // ==========================================================================
   const contactForm = document.getElementById('customContactForm');
-  const googleFormBaseUrl = 'https://forms.gle/SKmL1wdYauKBmAGz6';
+  const googleFormBaseUrl = 'https://forms.gle/TEpGierhWra2n8V39';
 
   contactForm.addEventListener('submit', (e) => {
     e.preventDefault();
